@@ -1,7 +1,7 @@
 # Order! A Board Meeting Simulator
 
 **Version:** 0.2 (planning, pre-build)
-**Status:** Scope locked for MVP
+**Status:** Abandoned (August 2026). The MVP was built but never became really usable. Kept for reference.
 
 ---
 

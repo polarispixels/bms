@@ -1,8 +1,12 @@
 # Order! A Board Meeting Simulator
 
+> **Status: abandoned (August 2026).** This was an early experiment. It never became
+> really usable, it has known bugs, and nobody is working on it. The code stays up
+> under the MIT license for anyone who wants to read it or fork it.
+
 Order! is a game that teaches parliamentary procedure through interactive play. You take the role of a board chair managing a meeting with deterministic rules driven by a React UI. The game engine applies consistent parliamentary rules, procedural motions, and outcomes to simulate a realistic board meeting experience.
 
-**Play now:** [polarispixels.github.io/bms](https://polarispixels.github.io/bms/)
+**Try the unfinished prototype:** [polarispixels.github.io/bms](https://polarispixels.github.io/bms/)
 
 ## How to play
 
